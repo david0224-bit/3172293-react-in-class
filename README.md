@@ -182,10 +182,6 @@ Todas las rutas usan el prefijo `/api`. Las rutas protegidas requieren el encabe
 Proyecto desarrollado por aprendices de la ficha **3172293**:
 
 - David Suárez Valencia
-- Jacobo Agudelo López
-- Nicolás Echeverry
-- Maycol Silva
-- Dilan Estiven Gómez
 
 _[COMPLETAR: roles de cada integrante, instructor y centro de formación]_
 
