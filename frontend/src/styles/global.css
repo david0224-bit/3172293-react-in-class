@@ -112,6 +112,21 @@
 
     /*============== Utilidades de layout con tokens ================*/
 
+    /* Área táctil invisible de 48dp (M3).
+       Agrega un ::before centrado que mide como mínimo 48x48dp sin cambiar el tamaño visual.
+       El elemento debe estar posicionado (relative o absolute). */
+    @utility touch-target {
+        &::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: max(100%, var(--size-touch-target));
+            height: max(100%, var(--size-touch-target));
+            transform: translate(-50%, -50%);
+        }
+    }
+
     /* Capa de modales por encima del navbar */
     @utility z-modal {
         z-index: var(--z-modal);

@@ -31,7 +31,7 @@ export default function SelectInventory({
                 name={name}
                 value={value}
                 onChange={onChange}
-                id="htmlFor"
+                id={htmlFor}
                 className="
                     w-80
                     h-14

@@ -180,25 +180,21 @@ export default function UserRegisterForm() {
             />
 
             {/* Olvidaste contraseña */}
-            <Link to="/recover-password">
-            <button
-              type="button"
-              className="text-sm text-accent hover:underline"
+            <Link
+              to="/recover-password"
+              className="relative touch-target text-sm text-accent hover:underline"
             >
               ¿Olvidaste tu contraseña?
-            </button>
             </Link>
 
           </div>
 
           {/* Crear cuenta */}
-          <Link to="/CreateUserLogin">
-          <button
-            type="button"
-            className="text-sm text-accent hover:underline mb-4"
+          <Link
+            to="/CreateUserLogin"
+            className="relative touch-target justify-self-start text-sm text-accent hover:underline mb-6"
           >
             ¿No tienes cuenta?
-          </button>
           </Link>
 
         </div>
@@ -207,15 +203,14 @@ export default function UserRegisterForm() {
         <div className="flex gap-6 items-center justify-center">
 
           {/* Registrarse */}
-          <Link to="/CreateUserLogin">
-            <Button
-              variant="secondary"
-              size="md"
-              type="button"
-            >
-              Registrarse
-            </Button>
-          </Link>
+          <Button
+            variant="secondary"
+            size="md"
+            type="button"
+            onClick={() => navigate("/CreateUserLogin")}
+          >
+            Registrarse
+          </Button>
 
           {/* Iniciar sesión */}
           <Button

@@ -239,7 +239,7 @@ export default function CreateOrder() {
                 <button
                   type="button"
                   onClick={addDish}
-                  className="text-sm font-semibold text-accent hover:underline"
+                  className="relative touch-target text-sm font-semibold text-accent hover:underline"
                 >
                   + Agregar platillo
                 </button>
@@ -287,7 +287,7 @@ export default function CreateOrder() {
                             Number(e.target.value)
                           )
                         }
-                        className="w-full h-10 rounded-xl border border-border px-3 focus:outline-none focus:ring-2 focus:ring-focus-ring"
+                        className="w-full h-14 rounded-extra-small border border-border px-4 focus:outline-none focus:ring-2 focus:ring-focus-ring"
                       />
                     </div>
 
@@ -295,7 +295,7 @@ export default function CreateOrder() {
                       <button
                         type="button"
                         onClick={() => removeDish(index)}
-                        className="h-10 w-10 rounded-full bg-error-soft text-error hover:bg-error-soft-hover transition font-bold"
+                        className="relative touch-target h-10 w-10 rounded-full bg-error-soft text-error hover:bg-error-soft-hover transition font-bold"
                         title="Eliminar platillo"
                       >
                         🗑️

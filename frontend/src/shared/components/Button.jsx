@@ -57,18 +57,12 @@ export default function Button({
             h-8
             px-3
             rounded-full
-            before:absolute
-            before:-inset-y-2
-            before:inset-x-0
         `,
 
         md: `
             h-10
             px-6
             rounded-full
-            before:absolute
-            before:-inset-y-1
-            before:inset-x-0
         `,
 
         cancel: `
@@ -101,6 +95,7 @@ export default function Button({
             type={type}
             className={`
                 relative
+                touch-target
                 inline-flex
                 items-center
                 justify-center

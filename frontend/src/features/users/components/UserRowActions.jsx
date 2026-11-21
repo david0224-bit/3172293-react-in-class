@@ -53,12 +53,12 @@ export default function UserRowActions({ user }) {
   };
 
   return (
-    <div className="flex gap-2">
+    <div className="flex items-center gap-4">
 
       {/* Editar */}
       <button
         onClick={handleEdit}
-        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
+        className="relative touch-target inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
       >
         <Pencil size={20} />
       </button>
@@ -66,7 +66,7 @@ export default function UserRowActions({ user }) {
       {/* Eliminar */}
       <button
         onClick={handleDelete}
-        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
+        className="relative touch-target inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
       >
         <Trash2 size={20} />
       </button>
@@ -74,7 +74,7 @@ export default function UserRowActions({ user }) {
       {/* Ver */}
       <button
         onClick={handleView}
-        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
+        className="relative touch-target inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
       >
         <Eye size={20} />
       </button>

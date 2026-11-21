@@ -15,10 +15,10 @@ export function showSuccessAlert({
     timerProgressBar: true,
 
     customClass: {
-      popup: "rounded-2xl",
+      popup: "rounded-extra-large",
       title: "!text-success",
       confirmButton:
-        "bg-accent hover:bg-accent-hover px-4 py-2 rounded-lg text-on-accent",
+        "bg-accent hover:bg-accent-hover relative touch-target h-10 px-6 rounded-full text-sm text-on-accent",
       timerProgressBar: "!bg-accent",
     },
 
@@ -42,10 +42,10 @@ export function showCancelDeleteAlert({
     showConfirmButton: true,
 
     customClass: {
-      popup: "rounded-2xl",
+      popup: "rounded-extra-large",
       title: "!text-accent",
       confirmButton:
-        "bg-accent text-on-accent hover:bg-accent-hover px-4 py-2 rounded-lg",
+        "bg-accent text-on-accent hover:bg-accent-hover relative touch-target h-10 px-6 rounded-full text-sm",
       timerProgressBar: "!bg-accent",
     },
 
@@ -69,12 +69,12 @@ export function showConfirmDeleteAlert({
     reverseButtons: true,
 
     customClass: {
-      popup: "rounded-2xl",
+      popup: "rounded-extra-large",
       title: "!text-text-primary font-bold",
       confirmButton:
-        "!bg-error text-on-error hover:!bg-error-hover px-4 py-2 rounded-lg ml-2 font-medium",
+        "!bg-error text-on-error hover:!bg-error-hover relative touch-target h-10 px-6 rounded-full text-sm ml-2 font-medium",
       cancelButton:
-        "!bg-subtle text-text-primary hover:!bg-surface-hover px-4 py-2 rounded-lg font-medium",
+        "!bg-subtle text-text-primary hover:!bg-surface-hover relative touch-target h-10 px-6 rounded-full text-sm font-medium",
     },
 
     buttonsStyling: false,
@@ -93,10 +93,10 @@ export function showOpsAlert({
     confirmButtonText,
 
     customClass: {
-      popup: "rounded-2xl",
+      popup: "rounded-extra-large",
       title: "!text-error font-bold",
       confirmButton:
-        "bg-error text-on-error hover:bg-error-hover px-4 py-2 rounded-lg font-medium",
+        "bg-error text-on-error hover:bg-error-hover relative touch-target h-10 px-6 rounded-full text-sm font-medium",
     },
 
     buttonsStyling: false,
@@ -115,10 +115,10 @@ export function showUserErrorAlert({
     confirmButtonText: "Intentar de nuevo",
 
     customClass: {
-      popup: "rounded-2xl",
+      popup: "rounded-extra-large",
       title: "!text-error font-bold",
       confirmButton:
-        "bg-error text-on-error hover:bg-error-hover px-4 py-2 rounded-lg font-medium transition",
+        "bg-error text-on-error hover:bg-error-hover relative touch-target h-10 px-6 rounded-full text-sm font-medium transition",
     },
 
     buttonsStyling: false,

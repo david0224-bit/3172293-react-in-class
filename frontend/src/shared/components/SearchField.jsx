@@ -91,7 +91,7 @@ const SearchField = forwardRef(
                 aria-label={ariaLabel}
                 autoComplete={autoComplete}
                 onChange={(e) => onChange(e.target.value)}
-                className="search__input flex-1 bg-transparent px-2 text-text-primary placeholder:text-text-muted outline-none"
+                className="search__input h-full flex-1 bg-transparent px-2 text-text-primary placeholder:text-text-muted outline-none"
                 />
 
                 {!!value && !disabled && (
@@ -99,7 +99,7 @@ const SearchField = forwardRef(
                         type="button"
                         onClick={handleClear}
                         aria-label="Limpiar búsqueda"
-                        className="search__clear flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-surface-hover"
+                        className="search__clear relative touch-target flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-surface-hover"
                     >
                         <X className="size-icon-lg text-text-muted" />
                     </button>

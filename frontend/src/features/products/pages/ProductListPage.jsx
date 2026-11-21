@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { DataTable, Button, ListReportModal } from "@/shared";
 import { productColumns } from "../table/ProductColumns";
 import { getAllProducts } from "../services/productServices";
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 const productReportFields = [
   { key: "product_name", label: "Producto", default: true },
@@ -12,6 +12,7 @@ const productReportFields = [
 ];
 
 export default function ProductListPage() {
+  const navigate = useNavigate();
   const [products, setProducts] = useState([]);
   const [isReportOpen, setIsReportOpen] = useState(false);
   const [loading, setLoading] = useState(true);
@@ -59,11 +60,9 @@ export default function ProductListPage() {
               Generar reporte
             </Button>
 
-            <Link to="/CreateProduct">
-              <Button variant="primary">
+            <Button variant="primary" onClick={() => navigate("/CreateProduct")}>
                 Crear producto
               </Button>
-            </Link>
           </div>
         </div>
 

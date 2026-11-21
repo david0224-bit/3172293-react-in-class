@@ -149,7 +149,7 @@ export default function SupplierRegisterForm() {
 
           <form onSubmit={handleSubmit} className="space-y-6">
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-end">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-10 items-end">
 
               <div className="space-y-4">
 
@@ -209,7 +209,7 @@ export default function SupplierRegisterForm() {
                   error={errors.supplierAddress}
                 />
 
-                <div className="relative">
+                <div className="relative not-last:mb-10">
                   <Input
                     label="Número de contacto"
                     name="supplierPhone"
@@ -223,7 +223,7 @@ export default function SupplierRegisterForm() {
 
                   <button
                     type="button"
-                    className="absolute right-0 -bottom-6 text-xs text-text-secondary flex items-center gap-1 hover:underline"
+                    className="absolute touch-target right-0 -bottom-8 text-xs text-text-secondary flex items-center gap-1 hover:underline"
                   >
                     <span>+</span> Agregar teléfono
                   </button>
@@ -244,7 +244,7 @@ export default function SupplierRegisterForm() {
                   error={errors.supplierEmail}
                 />
 
-                <div className="relative">
+                <div className="relative not-last:mb-10">
                   <Input
                     label="Confirmar correo electrónico"
                     name="confirmSupplierEmail"
@@ -258,7 +258,7 @@ export default function SupplierRegisterForm() {
 
                   <button
                     type="button"
-                    className="absolute right-0 -bottom-6 text-xs text-text-secondary flex items-center gap-1 hover:underline"
+                    className="absolute touch-target right-0 -bottom-8 text-xs text-text-secondary flex items-center gap-1 hover:underline"
                   >
                     <span>+</span>
                     Agregar correo

@@ -84,13 +84,15 @@ export default function FileInput({
           )}
 
           {/* Acciones hover: reorder visual + eliminar */}
-          <div className="absolute top-1 right-1 flex flex-col gap-1 opacity-0 group-hover:opacity-100">
-            <button className="w-7 h-7 bg-panel rounded-full text-text-primary text-xs">
+          <div className="absolute top-1 right-1 flex flex-col gap-4 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100">
+            <button type="button" aria-label="Reordenar archivo" className="relative touch-target size-8 bg-panel rounded-full text-text-primary text-xs">
               ↕
             </button>
             <button
+              type="button"
+              aria-label="Eliminar archivo"
               onClick={() => remove(i)}
-              className="w-7 h-7 bg-panel rounded-full text-text-primary text-xs"
+              className="relative touch-target size-8 bg-panel rounded-full text-text-primary text-xs"
             >
               ✕
             </button>
@@ -110,7 +112,7 @@ export default function FileInput({
             strokeLength="0.15"
             bgOpacity="0.1"
             speed="1.3"
-            color="black"
+            color="var(--semantic-text-primary)"
           />
         ) : (
           <span className="text-accent text-sm">Seleccionar</span>

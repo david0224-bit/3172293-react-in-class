@@ -13,7 +13,7 @@ export default function Checkbox({
         <label
             htmlFor={id}
             className={`
-                    flex items-center gap-2
+                    flex min-h-12 items-center gap-3
                     text-sm
                     cursor-pointer
                     ${disabled ? "opacity-50 cursor-not-allowed" : ""}

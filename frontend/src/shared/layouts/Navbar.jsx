@@ -69,7 +69,7 @@ export default function Navbar() {
             <li>
               <Link
                 to={"/HomePage"}
-                className="hover:text-accent transition flex items-center gap-1.5"
+                className="hover:text-accent transition flex min-h-12 items-center gap-1.5"
               >
                 <House size={17} />
                 Inicio
@@ -79,7 +79,7 @@ export default function Navbar() {
             <li>
               <Link
                 to={"/dashboard/userList"}
-                className="hover:text-accent transition flex items-center gap-1.5"
+                className="hover:text-accent transition flex min-h-12 items-center gap-1.5"
               >
                 <Users size={17} />
                 Usuarios
@@ -89,7 +89,7 @@ export default function Navbar() {
             <li>
               <Link
                 to="/dashboard/access"
-                className="hover:text-accent transition flex items-center gap-1.5"
+                className="hover:text-accent transition flex min-h-12 items-center gap-1.5"
               >
                 <KeyRound size={17} />
                 Permisos
@@ -99,7 +99,7 @@ export default function Navbar() {
             <li>
               <Link
                 to={"/dashboard/readMenu"}
-                className="hover:text-accent transition flex items-center gap-1.5"
+                className="hover:text-accent transition flex min-h-12 items-center gap-1.5"
               >
                 <Utensils size={17} />
                 Menu
@@ -113,7 +113,7 @@ export default function Navbar() {
                   text: "Esta opción no está disponible en este momento.",
                 })
               }
-              className="cursor-pointer flex items-center gap-1.5"
+              className="cursor-pointer flex min-h-12 items-center gap-1.5"
             >
               <GraduationCap size={17} />
               Cursos
@@ -126,7 +126,7 @@ export default function Navbar() {
                   text: "Esta opción no está disponible en este momento.",
                 })
               }
-              className="cursor-pointer flex items-center gap-1.5"
+              className="cursor-pointer flex min-h-12 items-center gap-1.5"
             >
               <Image size={17} />
               Multimedia

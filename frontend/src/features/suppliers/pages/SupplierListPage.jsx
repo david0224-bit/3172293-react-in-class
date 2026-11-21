@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { DataTable, Button, ListReportModal } from "@/shared";
 import { suppliersColumns } from "../table/SuppliersColumns";
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { getAllSuppliers } from "../services/supplierServices.js";
 
 const suppliersReportFields = [
@@ -16,6 +16,7 @@ const suppliersReportFields = [
 ];
 
 export default function SupplierListPage() {
+  const navigate = useNavigate();
   const [isReportOpen, setIsReportOpen] = useState(false);
   const [suppliers, setSuppliers] = useState([]);
 
@@ -57,11 +58,9 @@ export default function SupplierListPage() {
               Generar reporte
             </Button>
 
-            <Link to="/CreateSupplier">
-              <Button variant="primary">
+            <Button variant="primary" onClick={() => navigate("/CreateSupplier")}>
                 Crear proveedor
               </Button>
-            </Link>
           </div>
         </div>
 

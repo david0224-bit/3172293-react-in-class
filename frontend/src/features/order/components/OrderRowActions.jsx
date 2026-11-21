@@ -47,10 +47,10 @@ export default function OrderRowActions({ order }) {
 };
 
   return (
-    <div className="flex items-center gap-2">
+    <div className="flex items-center gap-4">
       <button
         type="button"
-        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
+        className="relative touch-target inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
         onClick={handleEdit}
         title="Actualizar orden"
       >
@@ -59,7 +59,7 @@ export default function OrderRowActions({ order }) {
 
       <button
         type="button"
-        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
+        className="relative touch-target inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
         onClick={handleDelete}
         title="Eliminar orden"
       >
@@ -68,7 +68,7 @@ export default function OrderRowActions({ order }) {
 
       <button
         type="button"
-        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
+        className="relative touch-target inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
         onClick={handleView}
         title="Ver orden"
       >

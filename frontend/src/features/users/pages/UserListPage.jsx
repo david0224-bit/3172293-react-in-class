@@ -1,12 +1,13 @@
 import { DataTable } from "@/shared";
 import { UserColumns } from "../table/UserColumns";
 import { Button } from "../../../shared";
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import ReportConfigModal from "../reports/components/ReportConfigModal";
 import { useState, useEffect } from "react";
 import { getAllUsers } from "../services/userServices.js";
 
 export default function UserListPage() {
+  const navigate = useNavigate();
   const [isReportModalOpen, setIsReportModalOpen] = useState(false);
   const [users, setUsers] = useState([]);
 
@@ -49,11 +50,9 @@ export default function UserListPage() {
               Reportar usuario
             </Button>
 
-            <Link to="/CreateUser">
-              <Button size="sm" variant="primary">
+            <Button size="sm" variant="primary" onClick={() => navigate("/CreateUser")}>
                 Crear usuario
               </Button>
-            </Link>
           </div>
         </div>
 

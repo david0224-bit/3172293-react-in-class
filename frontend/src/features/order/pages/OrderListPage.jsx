@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { DataTable, Button, ListReportModal } from "@/shared";
 import { orderColumns } from "../table/OrderColumns";
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { getAllOrders } from "../services/orderServices.js";
 
 const orderReportFields = [
@@ -15,6 +15,7 @@ const orderReportFields = [
 ];
 
 export default function OrderListPage() {
+  const navigate = useNavigate();
   const [isReportOpen, setIsReportOpen] = useState(false);
   const [orders, setOrders] = useState([]);
 
@@ -60,11 +61,9 @@ export default function OrderListPage() {
               Generar reporte
             </Button>
 
-            <Link to="/CreateOrder">
-              <Button variant="primary">
+            <Button variant="primary" onClick={() => navigate("/CreateOrder")}>
                 Crear orden
               </Button>
-            </Link>
 
           </div>
         </div>

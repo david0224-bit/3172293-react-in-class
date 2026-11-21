@@ -77,7 +77,7 @@ const VerifyCode = () => {
 
                     <button
                         type="submit"
-                        className="h-10 w-full rounded-full bg-secondary px-6 text-sm font-medium text-on-secondary transition hover:bg-secondary-hover"
+                        className="relative touch-target h-10 w-full rounded-full bg-secondary px-6 text-sm font-medium text-on-secondary transition hover:bg-secondary-hover"
                     >
                         Verificar
                     </button>

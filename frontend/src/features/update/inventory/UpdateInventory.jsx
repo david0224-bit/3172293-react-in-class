@@ -220,7 +220,7 @@ export default function UpdateInventory() {
 
           <button
             type="button"
-            className="absolute top-6 right-8 bg-accent text-on-accent h-10 px-6 rounded-full text-sm font-medium flex items-center gap-2 svg:size-icon-sm hover:bg-accent-hover transition"
+            className="absolute touch-target top-6 right-8 bg-accent text-on-accent h-10 px-6 rounded-full text-sm font-medium flex items-center gap-2 svg:size-icon-sm hover:bg-accent-hover transition"
             onClick={() => navigate("/dashboard/inventoryList")}
           >
             <span>👁️‍🗨️</span> Ver inventario

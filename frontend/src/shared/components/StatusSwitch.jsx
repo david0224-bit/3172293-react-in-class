@@ -72,7 +72,7 @@ export default function StatusSwitch({
         className={`
         
             // Posicionamiento base del switch
-            relative inline-flex items-center
+            relative touch-target inline-flex items-center
             
             // Forma redondeada del contenedor
             rounded-full transition-colors

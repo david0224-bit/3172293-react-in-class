@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { DataTable, Button, ListReportModal } from "@/shared";
 import { inventoryColumns } from "../table/InventoryColumns";
 import { getAllInventory } from "../services/inventoryServices";
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 const inventoryReportFields = [
   { key: "product_name", label: "Producto", default: true },
@@ -14,6 +14,7 @@ const inventoryReportFields = [
 ];
 
 export default function InventoryListPage() {
+  const navigate = useNavigate();
   const [inventory, setInventory] = useState([]);
   const [isReportOpen, setIsReportOpen] = useState(false);
   const [loading, setLoading] = useState(true);
@@ -61,11 +62,9 @@ export default function InventoryListPage() {
               Generar reporte
             </Button>
 
-            <Link to="/Createinventory">
-              <Button variant="primary">
+            <Button variant="primary" onClick={() => navigate("/Createinventory")}>
                 Agregar producto
               </Button>
-            </Link>
           </div>
         </div>
 

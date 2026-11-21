@@ -122,7 +122,7 @@ export default function CreateProductInventory() {
 
           <button
             type="button"
-            className="absolute top-6 left-240 bg-accent text-on-accent h-10 px-6 rounded-full text-sm font-medium flex items-center gap-2 svg:size-icon-sm hover:bg-accent-hover transition"
+            className="absolute touch-target top-6 left-240 bg-accent text-on-accent h-10 px-6 rounded-full text-sm font-medium flex items-center gap-2 svg:size-icon-sm hover:bg-accent-hover transition"
             onClick={() => navigate("/dashboard/inventoryList")}
           >
             <span>👁️‍🗨️</span> Ver inventario
@@ -210,12 +210,6 @@ export default function CreateProductInventory() {
                     onChange={handleChange}
                     error={errors.productQuantity}
                   />
-
-                  <button
-                    type="button"
-                    className="absolute right-0 -bottom-6 text-xs text-text-secondary flex items-center gap-1 hover:underline"
-                  >
-                  </button>
                 </div>
               </div>
 

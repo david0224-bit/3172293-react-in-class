@@ -61,7 +61,7 @@ const RecoverPassword = () => {
 
                     <button
                         type="submit"
-                        className="h-10 w-full rounded-full bg-secondary px-6 text-sm font-medium text-on-secondary transition hover:bg-secondary-hover"
+                        className="relative touch-target h-10 w-full rounded-full bg-secondary px-6 text-sm font-medium text-on-secondary transition hover:bg-secondary-hover"
                     >
                         Enviar enlace de recuperación
                     </button>
@@ -69,7 +69,7 @@ const RecoverPassword = () => {
                     <button
                         type="button"
                         onClick={() => navigate("/auth")}
-                        className="h-10 w-full rounded-full px-3 text-sm font-medium text-text-primary hover:text-accent"
+                        className="relative touch-target h-10 w-full rounded-full px-3 text-sm font-medium text-text-primary hover:text-accent"
                     >
                         Volver al inicio de sesión
                     </button>

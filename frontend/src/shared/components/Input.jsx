@@ -51,22 +51,6 @@ export default function Input({
                 "
             >
                 
-                {/* Área interactiva invisible (48px) */}
-
-            <div
-                className="
-                    absolute
-                    inset-0
-                "   
-                onMouseDown={(e) => {
-                    e.preventDefault();
-
-                    //Mueve el foco al siguiente modo hermando en el dom
-                    //nextsiblings puede ser texto; si no es elemento valido,
-                    // focus() falla
-                    e.currentTarget.nextSibling.focus();
-                }}
-            />
 
             {/* Input visual */}
             <input
