@@ -419,7 +419,7 @@ export default function UpdateSupplier() {
                 />
 
                 {errors.observations && (
-                  <p className="text-red-500 text-sm mt-1">
+                  <p className="text-error text-sm mt-1">
                     {errors.observations}
                   </p>
                 )}
@@ -437,7 +437,7 @@ export default function UpdateSupplier() {
                   />
 
                   {errors.suppliedProducts && (
-                    <p className="text-red-500 text-sm">
+                    <p className="text-error text-sm">
                       {errors.suppliedProducts}
                     </p>
                   )}

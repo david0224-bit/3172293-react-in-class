@@ -19,9 +19,8 @@ export const IconButton = React.forwardRef(function IconButton(
     className = "",
     variant = "default",
 
-    // Tamaños
-    hitSize = 48,   // px (área táctil)
-    iconSize = 24,  // px (ícono visible)
+    // Tamaño: md = área táctil 48dp + ícono 24dp; sm = 40dp + 20dp
+    size = "md",
 
     // Accesibilidad
     ariaLabel,
@@ -60,6 +59,14 @@ export const IconButton = React.forwardRef(function IconButton(
         `,
     };
 
+    // Área táctil (hit) e ícono visible con la escala de espaciado del tema
+    const sizes = {
+        sm: { hit: "size-10", icon: "size-5" },
+        md: { hit: "size-12", icon: "size-6" },
+    };
+
+    const currentSize = sizes[size] ?? sizes.md;
+
     return (
         <button
             ref={ref}
@@ -67,22 +74,14 @@ export const IconButton = React.forwardRef(function IconButton(
             aria-label={ariaLabel}
             disabled={disabled}
             onClick={onClick}
-            className={clsx(baseStyles, variants[variant], className, {
+            className={clsx(baseStyles, currentSize.hit, variants[variant], className, {
                 "bg-subtle": isActive,
             })}
-            style={{
-                width: `${hitSize}px`,
-                height: `${hitSize}px`,
-            }}
             {...props}
         >
 
             <span
-            style={{
-                width: `${iconSize}px`,
-                height: `${iconSize}px`,
-            }}
-            className="flex items-center justify-center"
+            className={clsx("flex items-center justify-center", currentSize.icon)}
             >
             {children}
             </span>

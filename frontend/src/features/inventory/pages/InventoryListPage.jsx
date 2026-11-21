@@ -74,7 +74,7 @@ export default function InventoryListPage() {
             Cargando inventario...
           </p>
         ) : error ? (
-          <p className="text-center py-6 text-red-600">
+          <p className="text-center py-6 text-error">
             {error}
           </p>
         ) : (

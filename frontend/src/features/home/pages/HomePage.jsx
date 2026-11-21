@@ -13,13 +13,9 @@ export default function HomePage(){
             <Navbar/>
             <section
                 /* Se cambia 'min-h-screen' por 'flex-1' para acoplarse al alto exacto que deja la Navbar */
-                className="relative flex-1 w-full flex items-center justify-center text-text-primary"
+                className="relative flex-1 w-full flex items-center justify-center bg-cover bg-center text-text-primary"
 
-                style={{
-                    backgroundImage: `url(${heroBg})`,
-                    backgroundSize: "cover",
-                    backgroundPosition: "center",
-                }}
+                style={{ backgroundImage: `url(${heroBg})` }}
             >
                 <div className="absolute inset-0 bg-scrim-soft" />
 

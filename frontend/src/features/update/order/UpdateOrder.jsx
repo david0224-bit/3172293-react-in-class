@@ -317,7 +317,7 @@ export default function UpdateOrder() {
                 {formData.dishes.map((dish, index) => (
                   <div
                     key={index}
-                    className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_100px_40px] gap-4 items-end"
+                    className="grid grid-cols-1 md:grid-cols-order-item gap-4 items-end"
                   >
                     <Select
                       label={`Platillo ${index + 1}`}
@@ -334,7 +334,7 @@ export default function UpdateOrder() {
                       options={products}
                     />
 
-                    <div className="w-[100px] max-w-full">
+                    <div className="w-25 max-w-full">
                       <label
                         htmlFor={`quantity-${index}`}
                         className="block text-sm font-semibold text-text-secondary mb-2"
@@ -363,7 +363,7 @@ export default function UpdateOrder() {
                       <button
                         type="button"
                         onClick={() => removeDish(index)}
-                        className="h-10 w-10 rounded-full bg-red-100 text-red-600 hover:bg-red-200 transition font-bold"
+                        className="h-10 w-10 rounded-full bg-error-soft text-error hover:bg-error-soft-hover transition font-bold"
                         title="Eliminar platillo"
                       >
                         🗑️
@@ -374,7 +374,7 @@ export default function UpdateOrder() {
               </div>
 
               {errors.dishes && (
-                <p className="text-red-600 text-sm mt-3">
+                <p className="text-error text-sm mt-3">
                   {errors.dishes}
                 </p>
               )}

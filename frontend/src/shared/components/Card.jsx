@@ -10,11 +10,11 @@ const Card = ({ product }) => {
           w-80
           text-text-primary
           bg-panel/70
-          backdrop-blur-[2px]
+          backdrop-blur-xs
           shadow-lg
           rounded-2xl
           overflow-hidden
-          hover:shadow-black
+          hover:shadow-shadow
           transition-shadow
           duration-700
         ">

@@ -97,11 +97,11 @@ export function DropdownContent({ children, className = "" }) {
         bg-panel/95
         border-border
         p-1
-        backdrop-blur-[1px]
+        backdrop-blur-xs
         shadow-lg
         rounded-2xl
         overflow-hidden
-        hover:shadow-black
+        hover:shadow-shadow
         transition-shadow duration-700
         ${className}
       `}

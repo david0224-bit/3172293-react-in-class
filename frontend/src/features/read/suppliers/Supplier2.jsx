@@ -90,7 +90,7 @@ export default function ReadSupplier() {
               {/* Información */}
               <div className="rounded-2xl shadow-md p-8 bg-panel">
 
-                <div className="grid grid-cols-[220px_1fr] gap-y-5 text-text-primary">
+                <div className="grid grid-cols-detail gap-y-5 text-text-primary">
 
                   <span className="font-medium">Tipo de documento:</span>
                   <span>{supplier.documentType}</span>

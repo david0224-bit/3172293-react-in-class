@@ -40,7 +40,7 @@ export default function PermissionSelector({
       </div>
 
       {error && (
-        <p className="text-xs text-red-600 font-medium">
+        <p className="text-xs text-error font-medium">
           {error}
         </p>
       )}

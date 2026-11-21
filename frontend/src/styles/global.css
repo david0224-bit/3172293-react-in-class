@@ -36,6 +36,14 @@
     --color-form-to: var(--semantic-form-to);
     --color-scrim: var(--semantic-scrim);
     --color-scrim-soft: var(--semantic-scrim-soft);
+    --color-overlay: var(--semantic-overlay);
+    --color-shadow: var(--semantic-shadow);
+
+    /* ========Secondary========= */
+
+    --color-secondary: var(--semantic-secondary);
+    --color-secondary-hover: var(--semantic-secondary-hover);
+    --color-on-secondary: var(--semantic-on-secondary);
 
     /* ========Text========= */
 
@@ -59,7 +67,20 @@
     --color-success: var(--semantic-success);
     --color-warning: var(--semantic-warning);
     --color-error: var(--semantic-error);
+    --color-error-hover: var(--semantic-error-hover);
+    --color-error-soft: var(--semantic-error-soft);
+    --color-error-soft-hover: var(--semantic-error-soft-hover);
+    --color-on-error: var(--semantic-on-error);
     --color-warning-soft: var(--semantic-warning-soft);
+
+    /* ========Shape (rounded-*)========= */
+
+    --radius-extra-small: var(--shape-extra-small);
+    --radius-small: var(--shape-small);
+    --radius-medium: var(--shape-medium);
+    --radius-large: var(--shape-large);
+    --radius-extra-large: var(--shape-extra-large);
+    --radius-full: var(--shape-full);
 
     /* ========Typography========= */
 
@@ -76,9 +97,30 @@
 
     --font-weight-heading: var(--semantic-font-weight-heading);
     --font-body: var(--semantic-font-weight-body);
-    --font-label: var(--semantic-font-weigh-label);
+    --font-label: var(--semantic-font-weight-label);
 
 }
+
+    /*============== Utilidades de layout con tokens ================*/
+
+    /* Capa de modales por encima del navbar */
+    @utility z-modal {
+        z-index: var(--z-modal);
+    }
+
+    /* Ficha de detalle: columna de etiquetas + valor */
+    @utility grid-cols-detail {
+        grid-template-columns: var(--size-label-col) minmax(0, 1fr);
+    }
+
+    @utility grid-cols-detail-compact {
+        grid-template-columns: var(--size-label-col-compact) minmax(0, 1fr);
+    }
+
+    /* Ítem de orden: producto + cantidad + botón quitar */
+    @utility grid-cols-order-item {
+        grid-template-columns: minmax(0, 1fr) var(--size-quantity-col) var(--size-action-col);
+    }
 
     /*============== Control elementos nativos navegador ================*/
     @layer base {

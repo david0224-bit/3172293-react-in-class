@@ -26,15 +26,15 @@ const RecoverPassword = () => {
                 backgroundImage: `url(${restaurantBg})`,
             }}
         >
-            <div className="absolute inset-0 bg-black/50"></div>
+            <div className="absolute inset-0 bg-overlay/50"></div>
 
-            <div className="relative w-full max-w-md rounded-2xl border border-[var(--color-primary-800)] bg-black/70 p-8 shadow-2xl">
+            <div className="relative w-full max-w-md rounded-2xl border border-accent bg-panel/90 p-8 shadow-2xl">
                 <div className="text-center mb-6">
-                    <h1 className="text-2xl font-bold text-white">
+                    <h1 className="text-2xl font-bold text-text-primary">
                         Recuperar Contraseña
                     </h1>
 
-                    <p className="mt-2 text-sm text-gray-200">
+                    <p className="mt-2 text-sm text-text-secondary">
                         Ingresa tu correo registrado para recibir el enlace de
                         recuperación
                     </p>
@@ -44,7 +44,7 @@ const RecoverPassword = () => {
                     <div>
                         <label
                             htmlFor="email"
-                            className="mb-2 block text-sm font-medium text-white"
+                            className="mb-2 block text-sm font-medium text-text-primary"
                         >
                             Correo electrónico
                         </label>
@@ -55,13 +55,13 @@ const RecoverPassword = () => {
                             value={email}
                             onChange={(e) => setEmail(e.target.value)}
                             placeholder="Ingresa tu correo"
-                            className="w-full rounded-md border border-gray-300 bg-white px-4 py-2.5 text-sm text-gray-900 outline-none focus:border-[var(--color-primary-800)] focus:ring-2 focus:ring-[var(--color-primary-700)]"
+                            className="w-full rounded-md border border-border bg-field px-4 py-2.5 text-sm text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
                         />
                     </div>
 
                     <button
                         type="submit"
-                        className="w-full rounded-md bg-yellow-400 px-4 py-2.5 font-semibold text-gray-900 transition hover:bg-yellow-300"
+                        className="w-full rounded-md bg-secondary px-4 py-2.5 font-semibold text-on-secondary transition hover:bg-secondary-hover"
                     >
                         Enviar enlace de recuperación
                     </button>
@@ -69,7 +69,7 @@ const RecoverPassword = () => {
                     <button
                         type="button"
                         onClick={() => navigate("/auth")}
-                        className="w-full text-sm font-medium text-white hover:text-yellow-400"
+                        className="w-full text-sm font-medium text-text-primary hover:text-accent"
                     >
                         Volver al inicio de sesión
                     </button>

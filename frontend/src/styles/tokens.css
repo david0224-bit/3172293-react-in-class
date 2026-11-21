@@ -76,6 +76,34 @@
     --yellow-soft: #FEF9C2;
     --yellow-deep: #4A4410;
 
+    /* Rojos de error (paleta de error de Material Design 3) */
+    --error-950: #601410;
+    --error-800: #8C1D18;
+    --error-700: #B3261E;
+    --error-200: #F2B8B5;
+    --error-100: #F9DEDC;
+
+    /* Estados claros para el tema oscuro */
+    --green-300: #86EFAC;
+    --yellow-300: #FDE047;
+
+    /* Shape (escala de esquinas de Material Design 3) */
+    --shape-extra-small: 0.25rem; /* 4dp */
+    --shape-small: 0.5rem; /* 8dp */
+    --shape-medium: 0.75rem; /* 12dp */
+    --shape-large: 1rem; /* 16dp */
+    --shape-extra-large: 1.75rem; /* 28dp */
+    --shape-full: 9999px;
+
+    /* Capas (z-index) */
+    --z-modal: 120; /* Modales por encima del navbar (z-50) */
+
+    /* Medidas de layout */
+    --size-label-col: 13.75rem; /* 220px: columna de etiquetas en fichas de detalle */
+    --size-label-col-compact: 11.25rem; /* 180px */
+    --size-quantity-col: 6.25rem; /* 100px: columna de cantidad en ítems de orden */
+    --size-action-col: 2.5rem; /* 40px: columna del botón de acción */
+
     /* Font Family */
     --main-font: helvetica, Arial, sans-serif;
     --secundary-font: Helvetica, Arial;

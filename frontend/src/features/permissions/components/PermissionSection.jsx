@@ -12,7 +12,7 @@ export default function PermissionSection({ module, permissions, onPermissionCha
       {/* Checkboxes */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {module.actions.map((action) => (
-          <div key={action.id} className="flex items-center min-h-[32px]">
+          <div key={action.id} className="flex items-center min-h-8">
             <Checkbox
               id={action.id}
               name={action.id}

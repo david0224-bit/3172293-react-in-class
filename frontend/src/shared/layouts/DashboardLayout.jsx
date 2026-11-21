@@ -7,12 +7,8 @@ export default function DashboardLayout() {
   return (
     <>
       <div
-        className="min-h-screen w-full"
-        style={{
-          backgroundImage: `url(${authBg})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
+        className="min-h-screen w-full bg-cover bg-center"
+        style={{ backgroundImage: `url(${authBg})` }}
       >
         <main className="mx-auto min-h-screen bg-scrim">
             <Navbar />

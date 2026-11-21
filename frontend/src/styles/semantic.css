@@ -28,7 +28,7 @@
     --semantic-field: var(--gray-25); /*Fondo de inputs y selects*/
     --semantic-subtle: var(--gray-50); /*Rellenos neutros (placeholders de imagen, switches apagados)*/
     --semantic-surface-hover: var(--gray-25); /*Hover de filas, ítems y botones fantasma*/
-    --semantic-navbar: rgb(255 255 255 / 0.7); /*Fondo de la barra de navegación*/
+    --semantic-navbar: color-mix(in srgb, var(--white) 70%, transparent); /*Fondo de la barra de navegación*/
 
     /* ========Formularios (panel con degradado)========= */
 
@@ -38,7 +38,22 @@
     /* ========Capas sobre imágenes de fondo========= */
 
     --semantic-scrim: transparent; /*Capa sobre el fondo del dashboard*/
-    --semantic-scrim-soft: rgb(255 255 255 / 0.6); /*Capa sobre el fondo del home*/
+    --semantic-scrim-soft: color-mix(in srgb, var(--white) 60%, transparent); /*Capa sobre el fondo del home*/
+    --semantic-overlay: var(--black); /*Fondo detrás de modales (usar con opacidad: bg-overlay/60)*/
+    --semantic-shadow: var(--black); /*Color de sombras (rol "shadow" de M3)*/
+
+    /* ========Secondary (amarillo de marca)========= */
+
+    --semantic-secondary: var(--color-secondary-950);
+    --semantic-secondary-hover: var(--color-secondary-700);
+    --semantic-on-secondary: var(--gray-900); /*Texto sobre el amarillo*/
+
+    /* ========Error========= */
+
+    --semantic-error-hover: var(--error-800);
+    --semantic-error-soft: var(--error-100); /*Contenedor de error (fondos suaves)*/
+    --semantic-error-soft-hover: var(--error-200);
+    --semantic-on-error: var(--white); /*Texto sobre fondo de error*/
 
     /* ========Text========= */
 
@@ -61,7 +76,7 @@
 
     --semantic-success: var(--color-primary-950);
     --semantic-warning: var(--color-tertiary-950);
-    --semantic-error: var(--color-secondary-950);
+    --semantic-error: var(--error-700);
     --semantic-warning-soft: var(--yellow-soft); /*Etiquetas y chips informativos*/
 
     /* ========Typography========= */
@@ -130,8 +145,21 @@
 
     /* ========Capas sobre imágenes de fondo========= */
 
-    --semantic-scrim: rgb(11 15 23 / 0.82);
-    --semantic-scrim-soft: rgb(11 15 23 / 0.88);
+    --semantic-scrim: color-mix(in srgb, var(--dark-950) 82%, transparent);
+    --semantic-scrim-soft: color-mix(in srgb, var(--dark-950) 88%, transparent);
+
+    /* ========Secondary========= */
+
+    --semantic-secondary: var(--color-secondary-950);
+    --semantic-secondary-hover: var(--color-secondary-700);
+    --semantic-on-secondary: var(--gray-900);
+
+    /* ========Error========= */
+
+    --semantic-error-hover: var(--error-100);
+    --semantic-error-soft: var(--error-800);
+    --semantic-error-soft-hover: var(--error-700);
+    --semantic-on-error: var(--error-950);
 
     /* ========Text========= */
 
@@ -152,8 +180,8 @@
 
     /* ========State========= */
 
-    --semantic-success: #86efac;
-    --semantic-warning: #fde047;
-    --semantic-error: #fca5a5;
+    --semantic-success: var(--green-300);
+    --semantic-warning: var(--yellow-300);
+    --semantic-error: var(--error-200);
     --semantic-warning-soft: var(--yellow-deep);
 }

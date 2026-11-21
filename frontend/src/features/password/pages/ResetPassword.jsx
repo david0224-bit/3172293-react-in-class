@@ -37,15 +37,15 @@ const ResetPassword = () => {
                 backgroundImage: `url(${restaurantBg})`,
             }}
         >
-            <div className="absolute inset-0 bg-black/50"></div>
+            <div className="absolute inset-0 bg-overlay/50"></div>
 
-            <div className="relative w-full max-w-md rounded-2xl border border-[var(--color-primary-800)] bg-black/70 p-8 shadow-2xl">
+            <div className="relative w-full max-w-md rounded-2xl border border-accent bg-panel/90 p-8 shadow-2xl">
                 <div className="text-center mb-6">
-                    <h1 className="text-2xl font-bold text-white">
+                    <h1 className="text-2xl font-bold text-text-primary">
                         Restablecer Contraseña
                     </h1>
 
-                    <p className="mt-2 text-sm text-gray-200">
+                    <p className="mt-2 text-sm text-text-secondary">
                         Ingresa tu nueva contraseña para recuperar el acceso a
                         tu cuenta
                     </p>
@@ -55,7 +55,7 @@ const ResetPassword = () => {
                     <div>
                         <label
                             htmlFor="password"
-                            className="mb-2 block text-sm font-medium text-white"
+                            className="mb-2 block text-sm font-medium text-text-primary"
                         >
                             Nueva contraseña
                         </label>
@@ -66,14 +66,14 @@ const ResetPassword = () => {
                             value={password}
                             onChange={(e) => setPassword(e.target.value)}
                             placeholder="Ingresa tu nueva contraseña"
-                            className="w-full rounded-md border border-gray-300 bg-white px-4 py-2.5 text-sm text-gray-900 outline-none focus:border-[var(--color-primary-800)] focus:ring-2 focus:ring-[var(--color-primary-700)]"
+                            className="w-full rounded-md border border-border bg-field px-4 py-2.5 text-sm text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
                         />
                     </div>
 
                     <div>
                         <label
                             htmlFor="confirmPassword"
-                            className="mb-2 block text-sm font-medium text-white"
+                            className="mb-2 block text-sm font-medium text-text-primary"
                         >
                             Confirmar contraseña
                         </label>
@@ -86,13 +86,13 @@ const ResetPassword = () => {
                                 setConfirmPassword(e.target.value)
                             }
                             placeholder="Confirma tu nueva contraseña"
-                            className="w-full rounded-md border border-gray-300 bg-white px-4 py-2.5 text-sm text-gray-900 outline-none focus:border-[var(--color-primary-800)] focus:ring-2 focus:ring-[var(--color-primary-700)]"
+                            className="w-full rounded-md border border-border bg-field px-4 py-2.5 text-sm text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
                         />
                     </div>
 
                     <button
                         type="submit"
-                        className="w-full rounded-md bg-yellow-400 px-4 py-2.5 font-semibold text-gray-900 transition hover:bg-yellow-300"
+                        className="w-full rounded-md bg-secondary px-4 py-2.5 font-semibold text-on-secondary transition hover:bg-secondary-hover"
                     >
                         Restablecer contraseña
                     </button>

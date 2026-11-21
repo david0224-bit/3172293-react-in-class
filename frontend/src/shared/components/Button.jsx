@@ -54,9 +54,8 @@ export default function Button({
             px-4
             rounded-md
             before:absolute
-            before:content-['']
-            before:-inset-y-[8px]
-            before:-inset-x-[0px]
+            before:-inset-y-2
+            before:inset-x-0
         `,
 
         md: `
@@ -64,9 +63,8 @@ export default function Button({
             px-4
             rounded-md
             before:absolute
-            before:content-['']
-            before:-inset-y-[4px]
-            before:-inset-x-[0px]
+            before:-inset-y-1
+            before:inset-x-0
         `,
 
         cancel: `

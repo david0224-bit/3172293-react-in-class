@@ -57,7 +57,7 @@ export default function ReadProduct() {
   if (error || !product) {
     return (
       <div className="flex-1 flex flex-col justify-center items-center gap-4 p-6">
-        <p className="text-red-600">
+        <p className="text-error">
           {error || "Producto no encontrado."}
         </p>
 
@@ -137,9 +137,9 @@ export default function ReadProduct() {
               <span
                 className={`${
                   product.activo
-                    ? "bg-accent"
-                    : "bg-red-500"
-                } text-on-accent px-4 py-1 rounded-full text-sm font-semibold`}
+                    ? "bg-accent text-on-accent"
+                    : "bg-error text-on-error"
+                } px-4 py-1 rounded-full text-sm font-semibold`}
               >
                 {status}
               </span>

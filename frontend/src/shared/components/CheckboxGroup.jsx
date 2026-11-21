@@ -32,7 +32,7 @@ export default function CheckboxGroup({
       </div>
 
       {error && (
-        <span className="text-red-500 text-xs">
+        <span className="text-error text-xs">
           {error}
         </span>
       )}

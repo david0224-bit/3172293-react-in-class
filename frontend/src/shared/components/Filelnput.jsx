@@ -77,7 +77,7 @@ export default function FileInput({
           {isImage(file) ? (
             <img src={previews[i]} className="w-full h-full object-cover" />
           ) : (
-            <div className="w-full h-full flex flex-col items-center justify-center bg-field text-[10px] px-1">
+            <div className="w-full h-full flex flex-col items-center justify-center bg-field text-small px-1">
               <span className="font-semibold">PDF</span>
               <span className="truncate w-full text-center">{file.name}</span>
             </div>
@@ -113,7 +113,7 @@ export default function FileInput({
             color="black"
           />
         ) : (
-          <span className="text-blue-500 text-sm">Seleccionar</span>
+          <span className="text-accent text-sm">Seleccionar</span>
         )}
       </div>
 

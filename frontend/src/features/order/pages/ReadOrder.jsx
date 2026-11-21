@@ -134,7 +134,7 @@ export default function ReadOrder() {
                                 Información de la orden
                             </h3>
 
-                            <div className="grid grid-cols-[180px_1fr] gap-y-6">
+                            <div className="grid grid-cols-detail-compact gap-y-6">
 
                                 <span className="font-semibold">
                                     Número de orden:
