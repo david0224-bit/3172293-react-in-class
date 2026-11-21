@@ -20,7 +20,7 @@ export default function HomePage(){
                 <div className="absolute inset-0 bg-scrim-soft" />
 
                 <div className="z-10 text-center">
-                    <h1 className="mb-6 text-h1 font-heading "> Mis Productos</h1>
+                    <h1 className="mb-6 text-main font-heading "> Mis Productos</h1>
 
                     {/* 
                         Contenedor de las cards usando CSS Grid con Tailwind.

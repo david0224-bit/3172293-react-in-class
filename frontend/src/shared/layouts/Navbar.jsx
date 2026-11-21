@@ -58,7 +58,7 @@ export default function Navbar() {
 
           {/* Logo de marca */}
           <div className="hidden sm:block items-center">
-            <Link to={"/HomePage"} className="text-h1 font-heading">
+            <Link to={"/HomePage"} className="text-main font-heading">
               <img src={logo} alt="logo" className="h-12" />
             </Link>
           </div>

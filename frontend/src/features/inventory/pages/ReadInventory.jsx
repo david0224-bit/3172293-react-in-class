@@ -108,7 +108,7 @@ export default function ReadInventory() {
 
             <div className="flex-1 p-6 flex justify-center items-center border">
 
-                <div className="w-full max-w-6xl bg-primary rounded-3xl shadow-lg p-8 relative text-text-primary border-2 border-border">
+                <div className="w-full max-w-6xl bg-panel rounded-3xl shadow-lg p-8 relative text-text-primary border-2 border-border">
 
                     <Button
                         size="sm"
