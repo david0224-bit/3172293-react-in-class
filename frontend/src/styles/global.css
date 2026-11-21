@@ -5,6 +5,9 @@
 /* Las utilidades dark: siguen la clase .dark que aplica ThemeProvider */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* svg: aplica estilos a los íconos internos (ej. svg:size-icon-sm) */
+@custom-variant svg (& svg);
+
 @theme {
     /* ========Brand========= */
 
@@ -81,6 +84,12 @@
     --radius-large: var(--shape-large);
     --radius-extra-large: var(--shape-extra-large);
     --radius-full: var(--shape-full);
+
+    /* ========Íconos (size-icon-*)========= */
+
+    --spacing-icon-sm: var(--icon-sm);
+    --spacing-icon-md: var(--icon-md);
+    --spacing-icon-lg: var(--icon-lg);
 
     /* ========Typography========= */
 

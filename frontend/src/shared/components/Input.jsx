@@ -4,7 +4,6 @@ export default function Input({
     htmlFor,
     type = "text",
     variant= "primary",
-    size= "sm",
     ...props
 }){
     const variants = {
@@ -22,17 +21,6 @@ export default function Input({
         `,
     };
 
-    const sizes = {
-        sm: `
-            h-8
-        `,
-        md: `
-            h-10
-        `,
-        lg: `
-            h-12
-        `,
-    };
 
     return(
         <div className="w-80">
@@ -43,16 +31,10 @@ export default function Input({
                 htmlFor={htmlFor}
                 className={`
                     block
-                    text-caption
+                    text-small
                     text-text-secondary
-                    ${
-                      size === "sm"
-                        ? "-mb-2"
-                        : size === "md"
-                            ? "mb-0"
-                            : "mb-1"
-                    }
-                    ${error ? "border-error" : "text-caption"}
+                    mb-1
+                    ${error ? "text-error" : ""}
                 `}
             >
             {label}
@@ -63,7 +45,7 @@ export default function Input({
             <div
                 className="
                     relative
-                    h-12
+                    h-14
                     flex
                     items-center
                 "
@@ -93,7 +75,8 @@ export default function Input({
                 className={`
                     relative
                     w-full
-                    rounded-md
+                    h-14
+                    rounded-extra-small
                     border
                     px-4
                     text-body
@@ -102,10 +85,8 @@ export default function Input({
 
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-ring
-                    focus:ring-brand
+                    focus:ring-focus-ring
                     ${variants[variant]}
-                    ${sizes[size]}
                     ${error ? "border-error" : "border border-border"}
                 `}
                 {...props}
@@ -115,7 +96,7 @@ export default function Input({
 
             {/*feedback*/}
             {error && (
-                <p className="text-caption text-error place-self-start">{error}</p>
+                <p className="px-4 pt-1 text-small text-error place-self-start">{error}</p>
             )}
         </div>
     )

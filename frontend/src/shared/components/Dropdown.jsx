@@ -92,14 +92,15 @@ export function DropdownContent({ children, className = "" }) {
         z-50
         mt-1
         min-w-48
+        max-w-70
         border
         text-text-primary
         bg-panel/95
         border-border
-        p-1
+        py-2
         backdrop-blur-xs
         shadow-lg
-        rounded-2xl
+        rounded-extra-small
         overflow-hidden
         hover:shadow-shadow
         transition-shadow duration-700
@@ -129,7 +130,8 @@ export function DropdownItem({
       role="menuitem"
       onClick={handleClick}
       className={`
-        w-full text-left px-3 py-2 rounded-lg
+        flex h-12 w-full items-center gap-3 px-3 text-left text-sm
+        svg:size-icon-lg svg:shrink-0
         hover:bg-surface-hover focus:bg-surface-hover
         transition-colors
         ${className}

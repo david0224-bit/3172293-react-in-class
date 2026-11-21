@@ -5,12 +5,13 @@ import { Search, X, LoaderCircle } from "lucide-react";
 import clsx from "clsx";
 
 const baseStyles =
-    "search flex items-center rounded-xl px-3 transition-all border";
+    "search flex items-center gap-1 rounded-full px-4 transition-all border";
 
 const sizeStyles = {
-    sm: "h-9 text-sm",
-    md: "h-11 text-sm",
-    lg: "h-12 text-base",
+    // M3 search bar: 56dp de alto, forma completa, íconos de 24dp (sm es la variante compacta)
+    sm: "h-10 text-sm",
+    md: "h-14 text-body",
+    lg: "h-14 text-body",
 };
 
 const variantStyles = {
@@ -75,9 +76,9 @@ const SearchField = forwardRef(
                 )}
             >
                 {loading ? (
-                    <LoaderCircle className="size-4 shrink-0 animate-spin text-text-muted" />
+                    <LoaderCircle className="size-icon-lg shrink-0 animate-spin text-text-muted" />
                 ) : (
-                    <SearchIcon className="size-4 shrink-0 text-text-muted" />
+                    <SearchIcon className="size-icon-lg shrink-0 text-text-muted" />
                 )}
 
                 <input
@@ -98,9 +99,9 @@ const SearchField = forwardRef(
                         type="button"
                         onClick={handleClear}
                         aria-label="Limpiar búsqueda"
-                        className="search__clear rounded-full p-1 hover:bg-surface-hover"
+                        className="search__clear flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-surface-hover"
                     >
-                        <X className="size-4 text-text-muted" />
+                        <X className="size-icon-lg text-text-muted" />
                     </button>
                 )}
             </form>

@@ -18,7 +18,7 @@ export default function Select({
                  htmlFor={htmlFor}
                  className="
                     block
-                    text-caption
+                    text-small
                     text-text-secondary
                     "
                 >
@@ -34,8 +34,8 @@ export default function Select({
                 id="htmlFor"
                 className="
                     w-80
-                    h-12
-                    rounded-md
+                    h-14
+                    rounded-extra-small
                     border
                     px-4
                     bg-panel
@@ -57,7 +57,7 @@ export default function Select({
             </select>
             {/*feedback*/}
             {error && (
-                <p className="text-caption text-error place-self-start mt-1">{error}</p>
+                <p className="px-4 pt-1 text-small text-error place-self-start">{error}</p>
             )}
         </div>
     )

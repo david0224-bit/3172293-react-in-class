@@ -1,7 +1,6 @@
 
 import { Pencil, Trash2, Eye } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import { Button } from "@/shared";
 import Swal from "sweetalert2";
 import {
   showConfirmDeleteAlert,
@@ -49,32 +48,32 @@ export default function OrderRowActions({ order }) {
 
   return (
     <div className="flex items-center gap-2">
-      <Button
+      <button
         type="button"
-        variant="icon"
+        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
         onClick={handleEdit}
         title="Actualizar orden"
       >
-        <Pencil size={16} />
-      </Button>
+        <Pencil size={20} />
+      </button>
 
-      <Button
+      <button
         type="button"
-        variant="icon"
+        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
         onClick={handleDelete}
         title="Eliminar orden"
       >
-        <Trash2 size={16} />
-      </Button>
+        <Trash2 size={20} />
+      </button>
 
-      <Button
+      <button
         type="button"
-        variant="icon"
+        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
         onClick={handleView}
         title="Ver orden"
       >
-        <Eye size={16} />
-      </Button>
+        <Eye size={20} />
+      </button>
     </div>
   );
 }

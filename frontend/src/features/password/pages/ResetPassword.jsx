@@ -66,7 +66,7 @@ const ResetPassword = () => {
                             value={password}
                             onChange={(e) => setPassword(e.target.value)}
                             placeholder="Ingresa tu nueva contraseña"
-                            className="w-full rounded-md border border-border bg-field px-4 py-2.5 text-sm text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
+                            className="h-14 w-full rounded-extra-small border border-border bg-field px-4 text-body text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
                         />
                     </div>
 
@@ -86,13 +86,13 @@ const ResetPassword = () => {
                                 setConfirmPassword(e.target.value)
                             }
                             placeholder="Confirma tu nueva contraseña"
-                            className="w-full rounded-md border border-border bg-field px-4 py-2.5 text-sm text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
+                            className="h-14 w-full rounded-extra-small border border-border bg-field px-4 text-body text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
                         />
                     </div>
 
                     <button
                         type="submit"
-                        className="w-full rounded-md bg-secondary px-4 py-2.5 font-semibold text-on-secondary transition hover:bg-secondary-hover"
+                        className="h-10 w-full rounded-full bg-secondary px-6 text-sm font-medium text-on-secondary transition hover:bg-secondary-hover"
                     >
                         Restablecer contraseña
                     </button>

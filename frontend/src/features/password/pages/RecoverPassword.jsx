@@ -55,13 +55,13 @@ const RecoverPassword = () => {
                             value={email}
                             onChange={(e) => setEmail(e.target.value)}
                             placeholder="Ingresa tu correo"
-                            className="w-full rounded-md border border-border bg-field px-4 py-2.5 text-sm text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
+                            className="h-14 w-full rounded-extra-small border border-border bg-field px-4 text-body text-text-primary outline-none focus:border-focus-border focus:ring-2 focus:ring-focus-ring"
                         />
                     </div>
 
                     <button
                         type="submit"
-                        className="w-full rounded-md bg-secondary px-4 py-2.5 font-semibold text-on-secondary transition hover:bg-secondary-hover"
+                        className="h-10 w-full rounded-full bg-secondary px-6 text-sm font-medium text-on-secondary transition hover:bg-secondary-hover"
                     >
                         Enviar enlace de recuperación
                     </button>
@@ -69,7 +69,7 @@ const RecoverPassword = () => {
                     <button
                         type="button"
                         onClick={() => navigate("/auth")}
-                        className="w-full text-sm font-medium text-text-primary hover:text-accent"
+                        className="h-10 w-full rounded-full px-3 text-sm font-medium text-text-primary hover:text-accent"
                     >
                         Volver al inicio de sesión
                     </button>

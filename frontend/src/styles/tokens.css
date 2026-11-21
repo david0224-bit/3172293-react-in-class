@@ -95,6 +95,11 @@
     --shape-extra-large: 1.75rem; /* 28dp */
     --shape-full: 9999px;
 
+    /* Íconos (tamaños de Material Design 3) */
+    --icon-sm: 1.125rem; /* 18dp: íconos dentro de botones */
+    --icon-md: 1.25rem; /* 20dp: íconos de botones de ícono compactos */
+    --icon-lg: 1.5rem; /* 24dp: íconos estándar (campos, menús, botones de ícono) */
+
     /* Capas (z-index) */
     --z-modal: 120; /* Modales por encima del navbar (z-50) */
 

@@ -19,7 +19,7 @@ export const IconButton = React.forwardRef(function IconButton(
     className = "",
     variant = "default",
 
-    // Tamaño: md = área táctil 48dp + ícono 24dp; sm = 40dp + 20dp
+    // Tamaño: md = contenedor 40dp + ícono 24dp; sm = contenedor 32dp + ícono 20dp (área táctil 48dp en ambos)
     size = "md",
 
     // Accesibilidad
@@ -33,36 +33,46 @@ export const IconButton = React.forwardRef(function IconButton(
 
     ref
 )   {
+    // Botón (área táctil): siempre transparente; la forma visible es el contenedor interno
     const baseStyles = `
+        group
         inline-flex items-center justify-center
+        focus:outline-none
+        disabled:opacity-50 disabled:pointer-events-none
+    `;
+
+    // Contenedor visible (M3: forma completa + capa de estado al hover)
+    const containerBase = `
+        flex items-center justify-center
         rounded-full
         transition-colors duration-200
-        focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2
-        disabled:opacity-50 disabled:pointer-events-none
+        group-focus-visible:ring-2 group-focus-visible:ring-offset-2
     `;
 
     const variants = {
         default: `
             text-text-secondary
-            hover:bg-surface-hover
-            focus-visible:ring-border
+            group-hover:bg-surface-hover
+            group-focus-visible:ring-border
         `,
         ghost: `
             text-text-secondary
-            hover:bg-surface-hover
-            focus-visible:ring-border
+            group-hover:bg-surface-hover
+            group-focus-visible:ring-border
         `,
         primary: `
             text-on-accent bg-accent
-            hover:bg-accent-hover
-            focus-visible:ring-focus-ring
+            group-hover:bg-accent-hover
+            group-focus-visible:ring-focus-ring
         `,
     };
 
-    // Área táctil (hit) e ícono visible con la escala de espaciado del tema
+    // Medidas M3 del icon button:
+    // - md (estándar): contenedor 40dp, ícono 24dp, área táctil 48dp
+    // - sm (extra small): contenedor 32dp, ícono 20dp, área táctil 48dp
     const sizes = {
-        sm: { hit: "size-10", icon: "size-5" },
-        md: { hit: "size-12", icon: "size-6" },
+        sm: { container: "size-8", icon: "svg:size-icon-md" },
+        md: { container: "size-10", icon: "svg:size-icon-lg" },
     };
 
     const currentSize = sizes[size] ?? sizes.md;
@@ -74,14 +84,14 @@ export const IconButton = React.forwardRef(function IconButton(
             aria-label={ariaLabel}
             disabled={disabled}
             onClick={onClick}
-            className={clsx(baseStyles, currentSize.hit, variants[variant], className, {
-                "bg-subtle": isActive,
-            })}
+            className={clsx(baseStyles, "size-12", className)}
             {...props}
         >
 
             <span
-            className={clsx("flex items-center justify-center", currentSize.icon)}
+            className={clsx(containerBase, currentSize.container, currentSize.icon, variants[variant], {
+                "bg-subtle": isActive,
+            })}
             >
             {children}
             </span>

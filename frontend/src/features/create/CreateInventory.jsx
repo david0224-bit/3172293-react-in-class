@@ -122,7 +122,7 @@ export default function CreateProductInventory() {
 
           <button
             type="button"
-            className="absolute top-6 left-240 bg-accent text-on-accent px-4 py-2 rounded-lg text-md font-semibold flex items-center gap-1 hover:bg-accent-hover transition"
+            className="absolute top-6 left-240 bg-accent text-on-accent h-10 px-6 rounded-full text-sm font-medium flex items-center gap-2 svg:size-icon-sm hover:bg-accent-hover transition"
             onClick={() => navigate("/dashboard/inventoryList")}
           >
             <span>👁️‍🗨️</span> Ver inventario

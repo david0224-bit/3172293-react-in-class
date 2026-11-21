@@ -77,7 +77,7 @@ export default function DataTable({ data, columns }) {
           placeholder="Buscar..."
           value={globalFilter ?? ""}
           onChange={(e) => setGlobalFilter(e.target.value)}
-          className="border border-border-strong rounded px-3 py-2 w-64 bg-panel text-text-primary placeholder:text-text-muted"
+          className="h-14 w-64 rounded-extra-small border border-border-strong px-4 bg-panel text-text-primary placeholder:text-text-muted"
         />
 
         {/* ================== SELECTOR DE FILAS ================== */}
@@ -85,7 +85,7 @@ export default function DataTable({ data, columns }) {
         <select
           value={table.getState().pagination.pageSize}
           onChange={(e) => table.setPageSize(Number(e.target.value))}
-          className="border border-border-strong rounded px-2 py-2 bg-panel text-text-primary"
+          className="h-14 rounded-extra-small border border-border-strong px-4 bg-panel text-text-primary"
         >
           {[5, 7, 10, 20, 50].map(size => (
             <option key={size} value={size}>
@@ -253,7 +253,7 @@ export default function DataTable({ data, columns }) {
             table.setPageIndex(page)
           }}
 
-          className="border border-border-strong rounded px-2 py-1 w-16 bg-panel text-text-primary"
+          className="h-14 w-20 rounded-extra-small border border-border-strong px-4 bg-panel text-text-primary"
         />
 
       </div>

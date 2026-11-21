@@ -162,7 +162,7 @@ export default function Navbar() {
               <DropdownItem>
                 <Link
                   to="/dashboard/userList"
-                  className="flex items-center gap-2 w-full"
+                  className="flex items-center gap-3 w-full self-stretch"
                 >
                   <Users size={17} />
                   Usuarios
@@ -172,7 +172,7 @@ export default function Navbar() {
               <DropdownItem>
                 <Link
                   to="/dashboard/productList"
-                  className="flex items-center gap-2 w-full"
+                  className="flex items-center gap-3 w-full self-stretch"
                 >
                   <Package size={17} />
                   Productos
@@ -182,7 +182,7 @@ export default function Navbar() {
               <DropdownItem>
                 <Link
                   to="inventoryList"
-                  className="flex items-center gap-2 w-full"
+                  className="flex items-center gap-3 w-full self-stretch"
                 >
                   <Boxes size={17} />
                   Inventario
@@ -192,7 +192,7 @@ export default function Navbar() {
               <DropdownItem>
                 <Link
                   to="supplierList"
-                  className="flex items-center gap-2 w-full"
+                  className="flex items-center gap-3 w-full self-stretch"
                 >
                   <Truck size={17} />
                   Proveedores
@@ -202,7 +202,7 @@ export default function Navbar() {
               <DropdownItem>
                 <Link
                   to="orderList"
-                  className="flex items-center gap-2 w-full"
+                  className="flex items-center gap-3 w-full self-stretch"
                 >
                   <ClipboardList size={17} />
                   Ordenes
@@ -210,7 +210,7 @@ export default function Navbar() {
               </DropdownItem>
 
               <DropdownItem>
-                    <Link to="/dashboard/access" className="flex items-center gap-2 w-full">
+                    <Link to="/dashboard/access" className="flex items-center gap-3 w-full self-stretch">
                     <ShieldCheck size={17} />
                       Gestión permisos
                     </Link>
@@ -220,7 +220,7 @@ export default function Navbar() {
                 <button
                   type="button"
                   onClick={toggleTheme}
-                  className="flex items-center gap-2 w-full text-left"
+                  className="flex items-center gap-3 w-full self-stretch text-left"
                 >
                   {theme === "light" ? (
                     <>
@@ -240,7 +240,7 @@ export default function Navbar() {
                 <button
                   type="button"
                   onClick={handleLogout}
-                  className="flex items-center gap-2 w-full text-left"
+                  className="flex items-center gap-3 w-full self-stretch text-left"
                 >
                   <LogOut size={17} />
                   Cerrar sesión

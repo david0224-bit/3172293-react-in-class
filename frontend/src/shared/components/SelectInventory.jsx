@@ -18,7 +18,7 @@ export default function SelectInventory({
                  htmlFor={htmlFor}
                  className="
                     block
-                    text-caption
+                    text-small
                     text-text-secondary
                     "
                 >
@@ -34,8 +34,8 @@ export default function SelectInventory({
                 id="htmlFor"
                 className="
                     w-80
-                    h-10
-                    rounded-md
+                    h-14
+                    rounded-extra-small
                     border-1
                     border-border
                     px-4
@@ -56,7 +56,7 @@ export default function SelectInventory({
             </select>
             {/*feedback*/}
             {error && (
-                <p className="text-caption text-error place-self-start mt-1">{error}</p>
+                <p className="px-4 pt-1 text-small text-error place-self-start">{error}</p>
             )}
         </div>
     )

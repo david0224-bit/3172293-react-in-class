@@ -37,7 +37,7 @@ export default function ListReportModal({ isOpen, onClose, title, data, fields, 
   return createPortal(
     <div className="fixed inset-0 z-modal flex items-center justify-center bg-overlay/60 backdrop-blur-sm">
       <div className="w-full max-w-md rounded-extra-large bg-panel px-6 py-6 shadow-2xl">
-        <h2 className="mb-6 text-xl font-semibold">Generar reporte de {title}</h2>
+        <h2 className="mb-6 text-2xl font-semibold">Generar reporte de {title}</h2>
         <div className="mb-4">
           <Select
             label="Formato del reporte"
@@ -61,7 +61,7 @@ export default function ListReportModal({ isOpen, onClose, title, data, fields, 
             />
           ))}
         </div>
-        <div className="mt-6 flex justify-end gap-3">
+        <div className="mt-6 flex justify-end gap-2">
           <Button variant="secondary" onClick={onClose}>Cancelar</Button>
           <Button variant="primary" onClick={handleGenerate} disabled={!selectedKeys.length}>Generar reporte</Button>
         </div>

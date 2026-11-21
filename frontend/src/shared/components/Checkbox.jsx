@@ -15,7 +15,7 @@ export default function Checkbox({
             className={`
                     flex items-center gap-2
                     text-sm
-                    cursor-printer
+                    cursor-pointer
                     ${disabled ? "opacity-50 cursor-not-allowed" : ""}
                     ${className}
 
@@ -31,7 +31,7 @@ export default function Checkbox({
                 checked={checked}
                 disabled={disabled}
                 onChange={onChange}
-                className="w-5 h-5"
+                className="size-4.5 shrink-0"
             />
 
             {/*texto del checkbox*/}

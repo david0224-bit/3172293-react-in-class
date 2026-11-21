@@ -48,11 +48,15 @@ export default function Button({
         `,
     };
 
+    // Medidas de Material Design 3:
+    // - Botón estándar: 40dp de alto, 24dp de padding lateral, forma completa
+    // - Botón extra small: 32dp de alto, 12dp de padding lateral
+    // - Etiqueta label-large (14sp, medium) e íconos de 18dp con 8dp de separación
     const sizes = {
         sm: `
             h-8
-            px-4
-            rounded-md
+            px-3
+            rounded-full
             before:absolute
             before:-inset-y-2
             before:inset-x-0
@@ -60,46 +64,34 @@ export default function Button({
 
         md: `
             h-10
-            px-4
-            rounded-md
+            px-6
+            rounded-full
             before:absolute
             before:-inset-y-1
             before:inset-x-0
         `,
 
         cancel: `
+            h-10
             px-6
-            py-2
             rounded-full
-            font-semibold
         `,
 
         finish: `
-            px-8
-            py-2
+            h-10
+            px-6
             rounded-full
-            font-semibold
         `,
 
         back: `
-            px-4
-            py-1.5
+            h-8
+            px-3
             rounded-full
-            text-xs
-            font-semibold
-            flex
-            items-center
-            gap-1
         `,
         backProduct: `
-            px-4
-            py-1.5
+            h-8
+            px-3
             rounded-full
-            text-xs
-            font-semibold
-            flex
-            items-center
-            gap-1
             mb-3
         `,
     };
@@ -112,6 +104,11 @@ export default function Button({
                 inline-flex
                 items-center
                 justify-center
+                gap-2
+                text-sm
+                font-medium
+                svg:size-icon-sm
+                svg:shrink-0
                 transition-colors
                 ${variants[variant]}
                 ${sizes[size]}

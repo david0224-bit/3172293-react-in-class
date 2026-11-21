@@ -41,18 +41,26 @@ export default function StatusSwitch({
     }
   };
 
-  // Clases de tamaño del contenedor del switch
+  // Medidas M3 del switch: riel de 52x32dp y manija de 24dp con ícono de 16dp.
+  // md y lg siguen la norma; sm es una variante compacta.
   const sizes = {
-    sm: "h-5 w-9",
-    md: "h-6 w-11",
-    lg: "h-7 w-14",
+    sm: "h-6 w-10",
+    md: "h-8 w-13",
+    lg: "h-8 w-13",
   };
 
   // Clases de tamaño del "knob" (el circulo que se mueve)
   const knobSizes = {
-    sm: "h-4 w-4",
-    md: "h-5 w-5",
-    lg: "h-6 w-6",
+    sm: "size-4",
+    md: "size-6",
+    lg: "size-6",
+  };
+
+  // Recorrido de la manija: ancho del riel - manija - 4dp de margen a cada lado
+  const knobTravel = {
+    sm: "translate-x-4",
+    md: "translate-x-5",
+    lg: "translate-x-5",
   };
 
   return (
@@ -84,7 +92,7 @@ export default function StatusSwitch({
         */}
         <span
             className={`
-            absolute left-0.5 flex items-center justify-center
+            absolute left-1 flex items-center justify-center
             
             // Forma del knob
             rounded-full bg-panel shadow
@@ -96,7 +104,7 @@ export default function StatusSwitch({
             ${knobSizes[size]}
 
             // Posici+on dependiendo del estado
-            ${isActive ? "translate-x-full" : "translate-x-0"}
+            ${isActive ? knobTravel[size] : "translate-x-0"}
         `}
         >
 
@@ -106,9 +114,9 @@ export default function StatusSwitch({
             ✕ inactivo
         */}
         {isActive ? (
-            <Check size={12} className="text-accent" />
+            <Check size={16} className="text-accent" />
         ) : (
-            <X size={12} className="text-text-muted" />
+            <X size={16} className="text-text-muted" />
         )}
         </span>
 

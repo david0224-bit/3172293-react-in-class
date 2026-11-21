@@ -49,23 +49,23 @@ export default function ProductRowActions({ product }) {
     <div className="flex gap-2">
       <button
         onClick={handleEdit}
-        className="p-1 rounded hover:bg-surface-hover"
+        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
       >
-        <Pencil size={16} />
+        <Pencil size={20} />
       </button>
 
       <button
         onClick={handleDelete}
-        className="p-1 rounded hover:bg-surface-hover"
+        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
       >
-        <Trash2 size={16} />
+        <Trash2 size={20} />
       </button>
 
       <button
         onClick={handleView}
-        className="p-1 rounded hover:bg-surface-hover"
+        className="inline-flex size-8 items-center justify-center rounded-full hover:bg-surface-hover"
       >
-        <Eye size={16} />
+        <Eye size={20} />
       </button>
     </div>
   );

@@ -12,7 +12,7 @@ const Card = ({ product }) => {
           bg-panel/70
           backdrop-blur-xs
           shadow-lg
-          rounded-2xl
+          rounded-medium
           overflow-hidden
           hover:shadow-shadow
           transition-shadow
@@ -26,7 +26,7 @@ const Card = ({ product }) => {
             />
             )}
 
-            <div className="p-5 space-y-3">
+            <div className="p-4 space-y-3">
                 <h2 className="text-xl font-semibold">
                     {displayTitle}
                 </h2>
